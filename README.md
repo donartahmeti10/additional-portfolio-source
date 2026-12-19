@@ -1,14 +1,16 @@
-# Additional portfolio source
+# Additional portfolio projects
 
-Eight historical frontend projects. Each link is a separate source-only ZIP for code review. No history, backend credentials, customer records or binary assets.
+Each project has its own repository. Open its source tree on GitHub; no archive download is needed.
 
-- [apacarebox](./apacarebox-source.zip)
-- [jv-group](./jv-group-source.zip)
-- [jv](./jv-source.zip)
-- [power-fn-management](./power-fn-management-source.zip)
-- [powerfn](./powerfn-source.zip)
-- [qrcode-jva](./qrcode-jva-source.zip)
-- [qrcode-menu1](./qrcode-menu1-source.zip)
-- [vali-ranch](./vali-ranch-source.zip)
+| Project | Source |
+| --- | --- |
+| APA Care Box | [Browse code](https://github.com/donartahmeti10/apacarebox) |
+| JV Website | [Browse code](https://github.com/donartahmeti10/jv-website-portfolio) |
+| JV Group (early version) | [Browse code](https://github.com/donartahmeti10/jv-group-early-portfolio) |
+| Power FN Management | [Browse code](https://github.com/donartahmeti10/power-fn-management) |
+| Power FN Website | [Browse code](https://github.com/donartahmeti10/powerfn) |
+| JV Contact QR Page | [Browse code](https://github.com/donartahmeti10/qrcode-jva) |
+| QR Menu | [Browse code](https://github.com/donartahmeti10/qrcode-menu1) |
+| Vali Ranch Menu | [Browse code](https://github.com/donartahmeti10/vali-ranch) |
 
-These are snapshots of the available source branches, not deployments. The archives omit private configuration and media, include sample data where relevant, and may not be runnable as-is.
+These are historical source samples for code review. They do not include production data, credentials or deployment settings. See each repository’s README for scope.
